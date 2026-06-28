@@ -4,12 +4,21 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "express": "^5.2.1"
-  }
+    "express": "^4.22.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sanjitakandel/basic-node-server.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sanjitakandel/basic-node-server/issues"
+  },
+  "homepage": "https://github.com/sanjitakandel/basic-node-server#readme"
 }
